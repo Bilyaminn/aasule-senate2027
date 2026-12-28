@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><script>(function(){try{var nav=performance.getEntriesByType('navigation')[0];if(nav&&nav.type==='reload'){history.scrollRestoration='manual';window.addEventListener('pageshow',function(){requestAnimationFrame(function(){requestAnimationFrame(function(){window.scrollTo(0,0);});});},{once:true});}}catch(e){}})();</script>
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="apple-touch-icon" href="candidate-logo.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10251d">
+<meta name="description" content="Create and download a personalised supporter poster for Engr. A.A. Sule 2027 — entirely in your browser; your photo is never uploaded.">
+<meta property="og:title" content="Create your supporter poster | Engr. A.A. Sule 2027">
+<meta property="og:image" content="candidate.jpg">
+<meta name="robots" content="index,follow">
+<title>Create Your Poster | Engr. A.A. Sule 2027</title>
+<link rel="stylesheet" href="css/generate.css?v=20261123">
+<link rel="stylesheet" href="css/upgrade.css?v=20261123">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<script>
+window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to poster creator</a>
+<div class="topstripe"></div>
+<div class="wrap" id="main">
+  <header class="generator-header">
+    <a class="generator-brand" href="index.html"><img class="generator-mark" src="candidate-logo.png" alt="Engr. Abdullahi A. Sule"><span><strong>ENGR. ABDULLAHI A. SULE</strong><small>NASARAWA NORTH</small></span></a>
+    <a class="homelink" href="index.html">← Back to home</a>
+  </header>
+  <div class="generator-intro">
+    
+    <h1>Make it yours.</h1>
+    <p>Add your photo, adjust the crop, then download your ready-to-share poster.</p>
+  </div>
+
+  <div class="grid">
+    <div class="panel">
+
+      <div class="panel-heading"><span class="panel-step">01</span><div><h2>Personalise your poster</h2><p>Your photo appears in the supporter inset.</p></div></div>
+
+      <div class="field">
+        <label for="userPhoto">Your photo</label>
+        <div class="upload" id="userUploadBox">
+          <label class="sr-only" for="userPhoto">Choose your photo</label>
+          <img id="userThumb" class="thumb" alt="Preview of your photo" width="64" height="64" style="display:none;">
+          <div class="hint" id="userHint" aria-live="polite">Tap to upload your photo</div>
+        <p class="privacy-note">🔒 Your photo stays on your device. It is processed in this browser and never uploaded.</p>
+          <input type="file" id="userPhoto" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+        </div>
+      </div>
+
+      <div class="field" id="cropField" style="display:none;">
+        <label>Adjust your photo</label>
+        <div class="cropperWrap">
+          <canvas id="cropCanvas" width="300" height="300"></canvas>
+        </div>
+        <label class="sr-only" for="zoomRange">Zoom your photo</label><input type="range" id="zoomRange" min="1" max="3" step="0.01" value="1">
+        <div class="crop-actions"><p class="hint" style="margin-top:8px; text-align:left;">Drag the photo to reposition it, use the slider to zoom.</p><button class="text-button" id="removePhoto" type="button">Remove photo</button></div>
+      </div>
+
+      <div class="template-field">
+        <div class="template-heading">
+          <div><span class="panel-step">02</span><div><h3>Choose a design</h3><p>Switch styles anytime; your photo and crop stay in place.</p></div></div>
+          <span class="template-live" id="templateStatus" role="status" aria-live="polite">Modern selected</span>
+        </div>
+        <div class="template-options" role="group" aria-label="Poster design template">
+          <button class="template-option" type="button" data-template="classic" aria-pressed="false"><span class="template-swatch classic-swatch" aria-hidden="true"><i></i><b></b></span><span><strong>Classic</strong><small>Traditional · bold</small></span></button>
+          <button class="template-option active" type="button" data-template="modern" aria-pressed="true"><span class="template-swatch modern-swatch" aria-hidden="true"><i></i><b></b></span><span><strong>Modern</strong><small>Fresh · contemporary</small></span></button>
+          <button class="template-option" type="button" data-template="premium" aria-pressed="false"><span class="template-swatch premium-swatch" aria-hidden="true"><i></i><b></b></span><span><strong>Premium</strong><small>Elegant · refined</small></span></button>
+        </div>
+      </div>
+
+    </div>
+
+    <div>
+      <div class="preview-heading"><div><span class="panel-step">03</span><strong>Live preview</strong></div><span>1080 × 1420 PX</span></div>
+      <div class="panel canvasholder">
+        <canvas id="poster" width="1080" height="1420" role="img" aria-label="Live preview of your supporter poster"></canvas>
+      </div>
+      <div class="actions">
+        <button class="primary" id="downloadBtn">Download poster</button>
+        <p class="export-status" id="exportStatus" role="status" aria-live="polite">Made by supporter, for supporters.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="generator-footer"><a class="generator-footer-brand" href="index.html"><img src="candidate-logo.png" alt="Engr. Abdullahi A. Sule"><span><strong>ENGR. ABDULLAHI A. SULE</strong><small>SENATE CANDIDATE · 2027</small></span></a><p>Made by supporter, for supporters.</p><span>Independent supporter-created material · Not an official campaign or party publication.</span></footer>
+</div>
+<script src="script.js?v=20261123" defer></script>
+</body>
+</html>
